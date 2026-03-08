@@ -1,0 +1,352 @@
+[
+	{
+		"id": 1,
+		"name": "Apple",
+		"price": 2.5,
+		"quantity": 18,
+		"total_value": 45
+	},
+	{
+		"id": 2,
+		"name": "Banana",
+		"price": 1.2,
+		"quantity": 16,
+		"total_value": 19.2
+	},
+	{
+		"id": 3,
+		"name": "Orange",
+		"price": 3.1,
+		"quantity": 9,
+		"total_value": 27.900000000000002
+	},
+	{
+		"id": 4,
+		"name": "Mango",
+		"price": 4.5,
+		"quantity": 4,
+		"total_value": 18
+	},
+	{
+		"id": 5,
+		"name": "Grapes",
+		"price": 3.8,
+		"quantity": 16,
+		"total_value": 60.8
+	},
+	{
+		"id": 6,
+		"name": "Strawberry",
+		"price": 5,
+		"quantity": 20,
+		"total_value": 100
+	},
+	{
+		"id": 7,
+		"name": "Watermelon",
+		"price": 6.2,
+		"quantity": 11,
+		"total_value": 68.2
+	},
+	{
+		"id": 8,
+		"name": "Pineapple",
+		"price": 4,
+		"quantity": 19,
+		"total_value": 76
+	},
+	{
+		"id": 9,
+		"name": "Peach",
+		"price": 2.9,
+		"quantity": 9,
+		"total_value": 26.099999999999998
+	},
+	{
+		"id": 10,
+		"name": "Pear",
+		"price": 2.2,
+		"quantity": 12,
+		"total_value": 26.400000000000002
+	},
+	{
+		"id": 11,
+		"name": "Apple",
+		"price": 2.5,
+		"quantity": 15,
+		"total_value": 37.5
+	},
+	{
+		"id": 12,
+		"name": "Banana",
+		"price": 1.2,
+		"quantity": 5,
+		"total_value": 6
+	},
+	{
+		"id": 13,
+		"name": "Orange",
+		"price": 3.1,
+		"quantity": 14,
+		"total_value": 43.4
+	},
+	{
+		"id": 14,
+		"name": "Mango",
+		"price": 4.5,
+		"quantity": 13,
+		"total_value": 58.5
+	},
+	{
+		"id": 15,
+		"name": "Grapes",
+		"price": 3.8,
+		"quantity": 14,
+		"total_value": 53.199999999999996
+	},
+	{
+		"id": 16,
+		"name": "Strawberry",
+		"price": 5,
+		"quantity": 13,
+		"total_value": 65
+	},
+	{
+		"id": 17,
+		"name": "Watermelon",
+		"price": 6.2,
+		"quantity": 15,
+		"total_value": 93
+	},
+	{
+		"id": 18,
+		"name": "Pineapple",
+		"price": 4,
+		"quantity": 17,
+		"total_value": 68
+	},
+	{
+		"id": 19,
+		"name": "Peach",
+		"price": 2.9,
+		"quantity": 17,
+		"total_value": 49.3
+	},
+	{
+		"id": 20,
+		"name": "Pear",
+		"price": 2.2,
+		"quantity": 6,
+		"total_value": 13.200000000000001
+	},
+	{
+		"id": 21,
+		"name": "Apple",
+		"price": 2.5,
+		"quantity": 10,
+		"total_value": 25
+	},
+	{
+		"id": 22,
+		"name": "Banana",
+		"price": 1.2,
+		"quantity": 13,
+		"total_value": 15.6
+	},
+	{
+		"id": 23,
+		"name": "Orange",
+		"price": 3.1,
+		"quantity": 3,
+		"total_value": 9.3
+	},
+	{
+		"id": 24,
+		"name": "Mango",
+		"price": 4.5,
+		"quantity": 16,
+		"total_value": 72
+	},
+	{
+		"id": 25,
+		"name": "Grapes",
+		"price": 3.8,
+		"quantity": 12,
+		"total_value": 45.599999999999994
+	},
+	{
+		"id": 26,
+		"name": "Strawberry",
+		"price": 5,
+		"quantity": 20,
+		"total_value": 100
+	},
+	{
+		"id": 27,
+		"name": "Watermelon",
+		"price": 6.2,
+		"quantity": 11,
+		"total_value": 68.2
+	},
+	{
+		"id": 28,
+		"name": "Pineapple",
+		"price": 4,
+		"quantity": 15,
+		"total_value": 60
+	},
+	{
+		"id": 29,
+		"name": "Peach",
+		"price": 2.9,
+		"quantity": 8,
+		"total_value": 23.2
+	},
+	{
+		"id": 30,
+		"name": "Pear",
+		"price": 2.2,
+		"quantity": 9,
+		"total_value": 19.8
+	},
+	{
+		"id": 31,
+		"name": "Apple",
+		"price": 2.5,
+		"quantity": 8,
+		"total_value": 20
+	},
+	{
+		"id": 32,
+		"name": "Banana",
+		"price": 1.2,
+		"quantity": 12,
+		"total_value": 14.399999999999999
+	},
+	{
+		"id": 33,
+		"name": "Orange",
+		"price": 3.1,
+		"quantity": 5,
+		"total_value": 15.5
+	},
+	{
+		"id": 34,
+		"name": "Mango",
+		"price": 4.5,
+		"quantity": 8,
+		"total_value": 36
+	},
+	{
+		"id": 35,
+		"name": "Grapes",
+		"price": 3.8,
+		"quantity": 6,
+		"total_value": 22.799999999999997
+	},
+	{
+		"id": 36,
+		"name": "Strawberry",
+		"price": 5,
+		"quantity": 18,
+		"total_value": 90
+	},
+	{
+		"id": 37,
+		"name": "Watermelon",
+		"price": 6.2,
+		"quantity": 19,
+		"total_value": 117.8
+	},
+	{
+		"id": 38,
+		"name": "Pineapple",
+		"price": 4,
+		"quantity": 11,
+		"total_value": 44
+	},
+	{
+		"id": 39,
+		"name": "Peach",
+		"price": 2.9,
+		"quantity": 15,
+		"total_value": 43.5
+	},
+	{
+		"id": 40,
+		"name": "Pear",
+		"price": 2.2,
+		"quantity": 6,
+		"total_value": 13.200000000000001
+	},
+	{
+		"id": 41,
+		"name": "Apple",
+		"price": 2.5,
+		"quantity": 13,
+		"total_value": 32.5
+	},
+	{
+		"id": 42,
+		"name": "Banana",
+		"price": 1.2,
+		"quantity": 15,
+		"total_value": 18
+	},
+	{
+		"id": 43,
+		"name": "Orange",
+		"price": 3.1,
+		"quantity": 10,
+		"total_value": 31
+	},
+	{
+		"id": 44,
+		"name": "Mango",
+		"price": 4.5,
+		"quantity": 4,
+		"total_value": 18
+	},
+	{
+		"id": 45,
+		"name": "Grapes",
+		"price": 3.8,
+		"quantity": 19,
+		"total_value": 72.2
+	},
+	{
+		"id": 46,
+		"name": "Strawberry",
+		"price": 5,
+		"quantity": 9,
+		"total_value": 45
+	},
+	{
+		"id": 47,
+		"name": "Watermelon",
+		"price": 6.2,
+		"quantity": 10,
+		"total_value": 62
+	},
+	{
+		"id": 48,
+		"name": "Pineapple",
+		"price": 4,
+		"quantity": 20,
+		"total_value": 80
+	},
+	{
+		"id": 49,
+		"name": "Peach",
+		"price": 2.9,
+		"quantity": 11,
+		"total_value": 31.9
+	},
+	{
+		"id": 50,
+		"name": "Pear",
+		"price": 2.2,
+		"quantity": 12,
+		"total_value": 26.400000000000002
+	}
+]
